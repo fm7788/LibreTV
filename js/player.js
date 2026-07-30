@@ -219,7 +219,7 @@ function initializePageContent() {
 
     // 设置页面标题
         if (currentEpisodes.length > 0) {
-        document.title = currentVideoTitle + '第${currentEpisodeIndex + 1}集'+' - 在线播放';
+        document.title = currentVideoTitle + '第 ' + (currentEpisodeIndex + 1) + ' 集 - 在线播放';
     } else {
         document.title = currentVideoTitle + ' - 在线播放';
     }
