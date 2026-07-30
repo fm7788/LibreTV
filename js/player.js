@@ -218,7 +218,12 @@ function initializePageContent() {
     }
 
     // 设置页面标题
-    document.title = currentVideoTitle + ' - 在线播放';
+        if (currentEpisodes.length > 0) {
+        document.title = currentVideoTitle + '第${currentEpisodeIndex + 1}集'+' - 在线播放';
+    } else {
+        document.title = currentVideoTitle + ' - 在线播放';
+    }
+    
     document.getElementById('videoTitle').textContent = currentVideoTitle;
 
     // 初始化播放器
