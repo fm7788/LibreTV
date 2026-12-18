@@ -36,8 +36,8 @@ const API_SITES = {
         name: '暴风资源',
     },
     tyyszy: {
-        api: 'https://tyyszy.com/api.php/provide/vod',
-        name: '天涯资源',
+        api: 'https://api.guangsuapi.com/api.php/provide/vod',
+        name: '光速资源',
     },
     // xiaomaomi: {
     //     api: 'https://zy.xiaomaomi.cc/api.php/provide/vod',
@@ -49,9 +49,9 @@ const API_SITES = {
         detail: 'http://ffzy5.tv', 
     },
     heimuer: {
-        api: 'https://json.heimuer.xyz/api.php/provide/vod',
-        name: '黑木耳',
-        detail: 'https://heimuer.tv', 
+        api: 'https://www.hongniuzy2.com/api.php/provide/vod',
+        name: '红牛资源',
+        detail: 'hhttps://www.hongniuzy2.com', 
     },
     zy360: {
         api: 'https://360zy.com/api.php/provide/vod',
@@ -62,12 +62,12 @@ const API_SITES = {
         name: 'iqiyi资源',
     },
     wolong: {
-        api: 'https://wolongzyw.com/api.php/provide/vod',
-        name: '卧龙资源',
+        api: 'https://suoniapi.com/api.php/provide/vod',
+        name: '索尼资源',
     }, 
     hwba: {
-        api: 'https://cjhwba.com/api.php/provide/vod',
-        name: '华为吧资源',
+        api: 'https://caiji.kczyapi.com/api.php/provide/vod',
+        name: '快车资源',
     },
     jisu: {
         api: 'https://jszyapi.com/api.php/provide/vod',
@@ -75,12 +75,12 @@ const API_SITES = {
         detail: 'https://jszyapi.com', 
     },
     dbzy: {
-        api: 'https://dbzy.tv/api.php/provide/vod',
-        name: '豆瓣资源',
+        api: 'http://m3u8.tiankongapi.com/api.php/provide/vod',
+        name: '天空资源',
     },
     mozhua: {
-        api: 'https://mozhuazy.com/api.php/provide/vod',
-        name: '魔爪资源',
+        api: 'http://api.1080zyku.com/inc/api.php/provide/vod',
+        name: '1080资源',
     },
     mdzy: {
         api: 'https://www.mdzyapi.com/api.php/provide/vod',
