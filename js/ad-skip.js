@@ -1,6 +1,6 @@
 /**
  * ad-skip.js — 基于 TS PTS 的切片广告检测与自动跳过（纯 JS，无依赖）
- * 移植自 dexterchock/101movies 的 TsPtsAdDetector.ts（AGPL-3.0）
+ * 移植自 movie.haoqimi.com（AGPL-3.0）
  *
  * 原理：切片广告是拼进正片流的独立片段，其 MPEG-TS PTS 时间戳会突变
  * （广告 PTS 重置回 0~50s 区间，正片 PTS 延续数万秒）。解析每个分片的
