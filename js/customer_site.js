@@ -1,7 +1,7 @@
 const CUSTOMER_SITES = {
     qiqi: {
-        api: 'https://www.qiqidys.com/api.php/provide/vod',
-        name: '七七资源',
+        api: 'https://ty.tyyszy5.com/api.php/provide/vod',
+        name: '天涯资源',
     }
 };
 
